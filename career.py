@@ -84,12 +84,7 @@ def filter_jobs(jobs):
         for job in jobs:
             if job['location'].strip().lower() == location_input :
                 matching_jobs += 1
-                print(f"company: {job['company']}")
-                print(f"position: {job['position']}")
-                print(f"location: {job['location']}")   
-                print(f"url: {job['url']}")
-                print(f"status: {job['status']}")
-                print()
+                display_job(job)
 
         #display matching jobs
         if matching_jobs == 0:
